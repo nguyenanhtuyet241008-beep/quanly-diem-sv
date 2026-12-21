@@ -65,4 +65,4 @@ ax.set_ylabel("Sinh viên")
 st.pyplot(fig)
 
 st.markdown("---")
-st.caption("Sinh viên thực hiện: [Họ và tên] - MSSV: [MSSV]")
+st.caption("Sinh viên thực hiện: [Nguyễn Ánh Tuyết] - MSSV: [082308010274]")
